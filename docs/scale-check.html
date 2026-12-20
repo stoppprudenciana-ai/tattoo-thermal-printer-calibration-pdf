@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stencil print scale worksheet</title>
+<meta name="description" content="Print a known 100 mm square using the same app, media and settings as your stencil. Measure between the centers of opposite lines. The readings below are examples.">
+<style>
+* { box-sizing:border-box }
+body { background:#0c0b11; color:#faf9ff; margin:0 auto; max-width:44rem; padding:24px 16px; font:16px/1.5 system-ui,sans-serif }
+h1 { margin:14px 0; font-size:clamp(1.65rem,5vw,2.1rem); letter-spacing:-.03em; line-height:1.2 }
+p { color:#d4d2de; margin:14px 0 }
+a { display:inline-flex; align-items:center; min-height:44px; color:#d7b6ff; text-underline-offset:4px }
+table { border-collapse:collapse; width:100%; font-variant-numeric:tabular-nums; text-align:left; font-size:clamp(14px,3vw,16px) }
+td,th { padding:9px 7px; border-bottom:1px solid #423b52 }
+th { background:#29203b }
+aside { border:1px solid #625378; border-radius:12px; padding:14px; margin-top:12px; line-height:2 }
+@media print { @page { margin:14mm } body,p,th { background:white; color:black; font-size:10pt } body { padding:0 } h1 { font-size:18pt } a { display:none } td,th { padding:5pt } }
+</style>
+</head>
+<body>
+<main>
+<a href="./">← Back to the calibration page</a>
+<h1>Stencil print scale worksheet</h1>
+<p>Print a known 100 mm square using the same app, media and settings as your stencil. Measure between the centers of opposite lines. The readings below are examples.</p>
+<a href="./scale-check.csv" download>Download the table (CSV)</a>
+<table aria-label="Stencil print scale worksheet">
+<thead><tr><th scope="col">Width (mm)</th><th scope="col">Height (mm)</th><th scope="col">Check first</th></tr></thead>
+<tbody>
+<tr><td>100</td><td>100</td><td>Artwork bounds and blank borders</td></tr>
+<tr><td>96</td><td>96</td><td>Fit or Shrink in the print dialog</td></tr>
+<tr><td>100</td><td>96</td><td>Feed direction and page layout</td></tr>
+<tr><td>102</td><td>102</td><td>Custom zoom or borderless expansion</td></tr>
+<tr><td>96</td><td>98</td><td>Repeat the test and compare both axes</td></tr>
+</tbody>
+</table>
+<p>Calculate each axis separately. Divide the printed distance by the intended distance. A 96 mm result on a 100 mm test means 96% scale. A 150 mm design at that scale prints 144 mm.</p>
+<p>A 100 × 96 mm result calls for another test. Uniform enlargement will distort the correct axis. Mark the feed direction and compare a second sheet before changing the artwork.</p>
+<aside aria-label="Notes for printouts">Paper __________ &nbsp; App __________ &nbsp; Scale ______ %<br>Width ______ mm &nbsp; Height ______ mm &nbsp; Feed edge __________</aside>
+<p><a href="https://www.tattoostencilmakerai.com/blog/tattoo-stencil-printing-too-small">Follow the two-axis troubleshooting guide at Stencora AI</a></p>
+</main>
+</body>
+</html>

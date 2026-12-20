@@ -1,5 +1,7 @@
 # Free 1:1 Thermal & Inkjet Tattoo Stencil Printer Calibration Test PDF (MIT)
 
+[Stencil print scale worksheet](https://stoppprudenciana-ai.github.io/tattoo-thermal-printer-calibration-pdf/scale-check.html) · [Download CSV](docs/scale-check.csv)
+
 [Download the A4 or US Letter two-page print check](docs/stencil-proof/README.md) to measure both axes, compare six line gaps and verify a 300 mm join.
 
 Open-source PostScript vector millimeter calibration reference (`72 / 25.4 = 2.834646 pt/mm`) for 203 DPI portable thermal copiers (Phomemo M08F, OZER), 300 DPI Brother PocketJet PJ-773/863/883 units, and Epson EcoTank stencil printers.

@@ -1,0 +1,6 @@
+Width (mm),Height (mm),Check first
+100,100,Artwork bounds and blank borders
+96,96,Fit or Shrink in the print dialog
+100,96,Feed direction and page layout
+102,102,Custom zoom or borderless expansion
+96,98,Repeat the test and compare both axes
